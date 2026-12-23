@@ -1,5 +1,7 @@
 # TubeGuard
 
+Free, open-source hobby project. No affiliation.
+
 > A Fire TV YouTube watch-time quota daemon. Counts every second of YouTube — regular videos *and* Shorts — then blocks YouTube outside your configured schedule or after your daily quota is used up.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
